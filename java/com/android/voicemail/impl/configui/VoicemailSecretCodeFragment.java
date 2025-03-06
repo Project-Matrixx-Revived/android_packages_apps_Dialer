@@ -27,6 +27,8 @@ import androidx.preference.PreferenceFragmentCompat;
 
 import com.android.dialer.R;
 
+import com.android.dialer.R;
+
 public class VoicemailSecretCodeFragment extends PreferenceFragmentCompat
     implements OnPreferenceClickListener {
 
